@@ -1,0 +1,129 @@
+[
+  {
+    "name": "fandom",
+    "BOT_TOKEN": "8630055415:AAGfit-NpZ2g6tz-SVaxf0xtVuXp3mViKZo",
+    "CHANNEL_ID": "-1004362403370",
+    "CHANNEL_URL": "https://t.me/allFandomCf",
+    "ADMIN_CHAT_ID": "-1004363362898",
+    "ADMIN_IDS": [8403489412, 8448903051],
+    "SIGNATURE_TEMPLATE": "｡𖦹°‧ @allFandomCf | #тейк",
+    "WELCOME_TEXT": "ㅤ ㅤ  ㅤ это админ оллфдкф\n    🐖      и он весит 0 кг его\n               надо покормить\n               тейками\n\n             1 тейк = 1 кг\n\n<blockquote>P.s мы ленивые свиньи, поэтому обязательно ставь # своего фандом сам. Без хештегов тейк не примем. Вот список всех фд <a href=\"https://t.me/allFandomCf/26\">(жми)</a></blockquote>",
+    "REPLY_BUTTONS": [
+      {"text": "Забрать", "url": "https://telegra.ph/Pravila-08-20-318"},
+      {"text": "Роблуксы", "url": "https://telegra.ph/Pravila-08-20-318"}
+    ],
+    "HASHTAG_MENU": [
+      {"text": "#тейк", "tag": "#тейк"},
+      {"text": "#интерактив", "tag": "#интерактив"},
+      {"text": "#мерч", "tag": "#мерч"},
+      {"text": "#Ос", "tag": "#Ос"},
+      {"text": "#МойФд", "tag": "#МойФд"},
+      {"text": "#Хедканон", "tag": "#Хедканон"},
+      {"text": "#сш", "tag": "#сш"},
+      {"text": "#факт", "tag": "#факт"}
+    ]
+  },
+  {
+    "name": "moodboard",
+    "BOT_TOKEN": "8749397819:AAEP8lP9rfqFeAJtc2C3WzX2tBqxJIZ11Hk",
+    "CHANNEL_ID": "-1004407774629",
+    "CHANNEL_URL": "https://t.me/moodboardcf",
+    "ADMIN_CHAT_ID": "-1003916492288",
+    "ADMIN_IDS": [8403489412, 8448903051],
+    "SIGNATURE_TEMPLATE": "<a href=\"https://t.me/moodboardcf\">MOODBOARDCF</a> | <a href=\"https://t.me/MoodbordCfBot\">BOT</a>",
+    "WELCOME_TEXT": "Ищи мудборды, кидай свои, предлагай идеи и многое другое.\n\n<blockquote>Принимаем любые тейки на тему мудбордов</blockquote>"
+  },
+  {
+    "name": "vpconfess",
+    "BOT_TOKEN": "8910361929:AAHy0FWp2hZNOcWRlNxFHQ9zzuyGxheE8Kk",
+    "CHANNEL_ID": "-1003758263947",
+    "CHANNEL_URL": "https://t.me/VPCONFESS",
+    "ADMIN_CHAT_ID": "-1003724462541",
+    "ADMIN_IDS": [8403489412, 8448903051],
+    "SIGNATURE_TEMPLATE": "#Тейк  ⋮  @VPCONFESS ෆ\n<blockquote>take bot→@FindMpBot</blockquote>",
+    "WELCOME_TEXT": "Ищи вп, админов по вп, кидай списки.\n\n<blockquote>Принимаем любые тейки на тему вп!</blockquote>",
+    "REPLY_BUTTONS": [
+      {"text": "Ищи вп в MpConfess", "url": "https://t.me/VPCONFESS/7"}
+    ]
+  },
+  {
+    "name": "avtobus",
+    "BOT_TOKEN": "8666701528:AAGFfe3VTGYX1GHEfetdw4Y9_TydKenBTeU",
+    "CHANNEL_ID": "-1003794294617",
+    "CHANNEL_URL": "https://t.me/avtobusicf",
+    "ADMIN_CHAT_ID": "-1003871253259",
+    "ADMIN_IDS": [8403489412, 8448903051],
+    "SIGNATURE_TEMPLATE": "🚌 [ #тейк & @avtoBusCfBot ] 🚍",
+    "WELCOME_TEXT": "🚌 | Перед тем как кинуть тейк, прочитайте правила, их можно найти в навигации канала, в противном случае ваш тейк не будет выложен.\n\n<blockquote>💺|Оформление добавлять НЕ нужно, бот сделает это сам\n(p.s. тут не работают прем эмоджи, поэтому не отправляйте их. Так же не используй бот для связи с админами, для этого есть поддержка,в боте нет возможности ответить на соо)</blockquote>",
+    "REPLY_BUTTONS": [
+      {"text": "Правила 📝", "url": "https://t.me/avtobusicf/9"},
+      {"text": "Поддержка 🔎", "url": "https://t.me/BussupportBot"}
+    ]
+  },
+  {
+    "name": "interns",
+    "BOT_TOKEN": "9231801134:AAEDTMQq8PjvoYE9orzdot72hqHFWMF_mjY",
+    "CHANNEL_ID": "-1003564967234",
+    "CHANNEL_URL": "https://t.me/Interns2012",
+    "ADMIN_CHAT_ID": "-1003936863989",
+    "ADMIN_IDS": [8403489412, 8448903051],
+    "SIGNATURE_TEMPLATE": "#Тейк/ / @Interns2012\n<blockquote>Отправить тейк: @Interntakebot</blockquote>",
+    "WELCOME_TEXT": "Здравствуй мой интерн!\n\n<blockquote>Отправь сюда свой тейк и мы его отправим в кф</blockquote>",
+    "REPLY_BUTTONS": [
+      {"text": "Правила 💊", "url": "https://t.me/Interns2012/35"},
+      {"text": "Поддержка 📝", "url": "https://t.me/InternCfsupportBot"}
+    ]
+  },
+  {
+    "name": "todayicf",
+    "BOT_TOKEN": "9221026437:AAFCp22XQpIF9uVlNw2YtYdb-8X4BG8fYv0",
+    "CHANNEL_ID": "-1004452683141",
+    "CHANNEL_URL": "https://t.me/TodayICf",
+    "ADMIN_CHAT_ID": "-1004371106975",
+    "ADMIN_IDS": [8403489412, 8448903051],
+    "SIGNATURE_TEMPLATE": "<a href=\"https://t.me/TodayICf\">Я тоже облажался</a>//@Todaytakebot",
+    "WELCOME_TEXT": "Расскажи, в чем сегодня облажался\n\n<blockquote>Перед отправкой тейка прочитай правила, иначе тейк не примут</blockquote>",
+    "REPLY_BUTTONS": [
+      {"text": "Правила 📝", "url": "https://t.me/TodayICf/945"},
+      {"text": "Поддержка 🔎", "url": "https://t.me/ImTodaySupportBot"}
+    ],
+    "HASHTAG_MENU": [
+      {"text": "#тейк", "tag": "#тейк"},
+      {"text": "#reddit", "tag": "#reddit"}
+    ]
+  },
+  {
+    "name": "adhd",
+    "BOT_TOKEN": "9220929593:AAEb5fm2x5aHLFzGZ2Crq5XbAOHMK0Nl3Iw",
+    "CHANNEL_ID": "-1002629051135",
+    "CHANNEL_URL": "https://t.me/ADHDKF",
+    "ADMIN_CHAT_ID": "-1004494319675",
+    "ADMIN_IDS": [8403489412, 8448903051],
+    "SIGNATURE_TEMPLATE": "#тейк : @ADHDKF ෆ\n<blockquote>take bot→@ADHDtakeBot</blockquote>",
+    "WELCOME_TEXT": "<b>𝟬𝟭.</b> Принимаем АБСОЛЮТНО любой контент, связанный с СДВГ\n<blockquote>Личный опыт, хедканоны, мысли, творчество, статьи и прочее</blockquote>\n\n<b>𝟬𝟮.</b> НЕ форматируйте посты сами\n<blockquote>Бот расставит оформление автоматически</blockquote>\n\n<b>𝟬𝟯.</b> Нейтрально относимся к самодиагностике\n<blockquote>Писать про неё можно, но без стигматизации и обесценивания чужого опыта</blockquote>",
+    "REPLY_BUTTONS": [
+      {"text": "Правила 🧁", "url": "https://telegra.ph/Pravila-SDVG-kf-08-01"},
+      {"text": "Тех. Поддержка 🍰", "url": "https://t.me/ADHDCfsupportBot"}
+    ]
+  },
+  {
+    "name": "creative",
+    "BOT_TOKEN": "8924667750:AAEy2Z2gIYbC67KU_X0bCl6sJVFZv0-NMz4",
+    "CHANNEL_ID": "-1003866968626",
+    "CHANNEL_URL": "https://t.me/MyCreativeCF",
+    "ADMIN_CHAT_ID": "-1003791993763",
+    "ADMIN_IDS": [8403489412, 8448903051],
+    "SIGNATURE_TEMPLATE": "#тейк@MyCreativeCF  ⋮  @MyCreativeCF \n<blockquote>ෆtake bot→@ShowHobbyTakeBot ˎˊ</blockquote>",
+    "WELCOME_TEXT": "<b>Кидайте АБСОЛЮТНО любое творчество:</b>\n<blockquote>вопросы, идеи,\nпоиск клиентов и поиск тех,\nкто выполнит вам заказ</blockquote>\n\n<b>02. НЕ ставьте оформление</b>\n<blockquote>— бот сам всё поставит</blockquote>\n\n<b>03. Рисунки не принимаем</b>\nПодробнее читать тут - <a href=\"https://t.me/MyCreativeCF/11781\">тут</a>",
+    "REPLY_BUTTONS": [
+      {"text": "Правила 🐸", "url": "https://telegra.ph/Pravila-tejkov-05-27-4"},
+      {"text": "Тех. Поддержка 💚", "url": "https://t.me/Showyourhobbysupport_bot"}
+    ],
+    "HASHTAG_MENU": [
+      {"text": "#ИщуКлиентов", "tag": "#ИщуКлиентов@MyCreativeCF"},
+      {"text": "#Куплю", "tag": "#Куплю@MyCreativeCF"},
+      {"text": "#Обмен", "tag": "#Обмен@MyCreativeCF"},
+      {"text": "#Идея", "tag": "#Идея@MyCreativeCF"}
+    ]
+  }
+]
